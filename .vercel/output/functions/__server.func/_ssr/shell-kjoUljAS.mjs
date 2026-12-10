@@ -2,7 +2,7 @@ import { o as require_jsx_runtime } from "../_libs/@radix-ui/react-collection+[.
 //#region node_modules/.nitro/vite/services/ssr/assets/shell-kjoUljAS.js
 var import_jsx_runtime = require_jsx_runtime();
 var EDITION = {
-	series: "The Education Revolution Pocket Guide",
+	series: "Blue and the Awesome Dudes Mini Field Guides",
 	volume: `Volume 30`,
 	title: "Bast",
 	author: "Blue and the Awesome Dudes",

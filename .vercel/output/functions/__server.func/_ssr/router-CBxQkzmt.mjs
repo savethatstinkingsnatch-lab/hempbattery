@@ -340,10 +340,10 @@ var Route$6 = createRootRoute({
 				name: "viewport",
 				content: "width=device-width, initial-scale=1"
 			},
-			{ title: "Bast — The Education Revolution, Volume 30" },
+			{ title: "Bast — Blue and the Awesome Dudes Mini Field Guides, Volume 30" },
 			{
 				name: "description",
-				content: "The Education Revolution Pocket Guide, Volume 30: Bast, by Blue and the Awesome Dudes. A reading of the 2013 hemp-bast supercapacitor, with the hazards left in view."
+				content: "Blue and the Awesome Dudes Mini Field Guides, Volume 30: Bast, by Blue and the Awesome Dudes. A reading of the 2013 hemp-bast supercapacitor, with the hazards left in view."
 			},
 			{
 				name: "theme-color",

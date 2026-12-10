@@ -2,8 +2,8 @@
 export const VOLUME = 30;
 
 export const EDITION = {
-  series: "The Education Revolution Pocket Guide",
-  seriesShort: "The Education Revolution",
+  series: "Blue and the Awesome Dudes Mini Field Guides",
+  seriesShort: "Blue and the Awesome Dudes Mini Field Guides",
   volume: `Volume ${VOLUME}`,
   title: "Hemp Batteries",
   author: "Blue and the Awesome Dudes",
